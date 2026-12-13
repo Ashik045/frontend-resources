@@ -195,3 +195,5 @@
 | [Unscreen](https://www.unscreen.com/)                                  | Remove Video Background 100% Automatically and Free.                                                        |
 | [Glass UI](https://ui.glass/generator/)                                | Glass UI is a free and open-source CSS library based on the glassmorphism design specifications.            |
 | [Mobile-friendly Test](https://search.google.com/test/mobile-friendly) | Test how easily a visitor can use your page on a mobile device.                                             |
+
+| [PicToHD](https://pictohd.com/) | Free local AI image upscaler in your browser with no upload or watermark. |
